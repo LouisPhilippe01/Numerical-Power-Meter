@@ -1,0 +1,13 @@
+;
+Nombre de scenarios;100
+Erreur moyenne (%);3,93
+Erreur mediane (%);3,29
+Ecart-type (%);3,13
+Erreur minimale (%);0,00
+Erreur maximale (%);12,41
+Erreur absolue moyenne (W);20,13
+Erreur absolue maximale (W);189,85
+Scenarios sous 2 % (%);32,00
+Scenarios en saturation (%);0,00
+Utilisation moyenne HX711 (%);20,35
+Utilisation maximale HX711 (%);35,32
