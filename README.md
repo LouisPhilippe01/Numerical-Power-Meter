@@ -1,5 +1,5 @@
 # Numerical Power Meter
-### Design of a Removable, Low-Cost Cycling Power Meter : School project as a mechanical engineering student.
+### Design of a Removable, Low-Cost Cycling Power Meter : Integrative School Project | Mechanical Engineering | 2026
 
 ## 1. Project Overview
 
