@@ -2,25 +2,19 @@
 
 ## Overview
 
-This folder contains the Computer-Aided Design (CAD) files developed for the Numerical Power Meter project.
+This folder contains the CATIA design files for the Numerical Power Meter project. The ZIP archive includes the mechanical components, individual parts, assemblies and finite element analysis files developed during the design process.
 
-The mechanical design focuses on the development of a removable strain-gauge installation on the left crank arm of a bicycle.
+## Main Components and Files
 
-## Design Objectives
+- **Enclosures (Boitiers A and B):** Represent the housing of the power meter, designed to contain and protect its electronic components.
+- **Final Assembly (Assemblage final):** Represents the complete mechanical assembly of the proposed power meter, integrating its different components.
+- **Crank Arm (MANIVELLE):** Represents the bicycle crank arm used as the basis for the sensor design.
+- **Strain Gauge Support Plate (Plaque support jauges):** Designed to support the strain gauges used to measure mechanical deformation.
+- **FEA Analysis (Test EFA):** Contains the finite element analysis performed to study the mechanical behavior of the crank arm under applied loading conditions.
+- **Electronic Components:** Includes the 3D models of the microcontroller, battery and other components integrated into the design.
 
-- Develop a removable mounting solution for the strain gauges.
-- Design the mechanical components required for sensor integration.
-- Document the geometry and assembly of the proposed design.
-- Perform a Finite Element Analysis (FEA) of the bicycle crank arm to evaluate its mechanical behavior under applied loading conditions.
+## Purpose
 
-## Folder Organization
+These CAD files document the mechanical design and component integration of the proposed cycling power meter. They provide a reference for understanding the geometry, assembly and mechanical analysis of the concept.
 
-- `Models/` – Individual 3D component models.
-- `Assemblies/` – Complete mechanical assemblies and subassemblies.
-- `FEA/` – Finite Element Analysis files, simulation setups and results.
-
-## Design Validation
-
-The CAD models and numerical analyses are intended to support the mechanical design of the proposed sensor.
-
-The design has not been validated through physical prototype testing. The FEA results provide numerical predictions based on the assumptions and boundary conditions defined in the simulations.
+The design and numerical analyses have not been validated through physical prototype testing.
